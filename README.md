@@ -1,6 +1,6 @@
 # TriagePilot — Rovo triage agent for Jira
 
-**Codegeist 2026 entry — Apps for Software Teams, aiming for the Best Agents (Rovo) and Best Teamwork Graph Integration bonus prizes.**
+**Codegeist 2026 entry — Apps for Software Teams, entered for the Best Agents (Rovo) bonus prize; it also uses Teamwork Graph for people context.**
 
 New Jira issues pile up faster than anyone can triage them. TriagePilot reads a work item the moment it is opened, suggests a priority, type and labels with transparent reasons, finds likely duplicates, and drafts a first reply to the reporter. It works two ways:
 
@@ -32,7 +32,7 @@ forge install -e development --site <your-site>.atlassian.net --product jira
 forge logs -e development   # one JSON line per action call
 ```
 
-`forge login` needs an Atlassian account; the app id in `manifest.yml` is currently a placeholder and is replaced by `forge create` / `forge register` on first login.
+`forge login` needs an Atlassian account. The app id in `manifest.yml` is the registered production app; judges should use the installation link above rather than registering a new app.
 
 ## Layout
 
